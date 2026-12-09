@@ -128,6 +128,60 @@ var ASSIGNMENTS = [{
     size: "half"
   }]
 }, {
+  client: "Str\u00f6er \u2013 Kochevent Olav\u2019s Kitchen",
+  images: [
+  {
+    id: 1301,
+    img: window.IMGS.stroeer_01,
+    size: "full"
+  },
+  {
+    id: 1302,
+    img: window.IMGS.stroeer_02,
+    size: "half"
+  },
+  {
+    id: 1303,
+    img: window.IMGS.stroeer_03,
+    size: "half"
+  },
+  {
+    id: 1304,
+    img: window.IMGS.stroeer_04,
+    size: "full"
+  },
+  {
+    id: 1305,
+    img: window.IMGS.stroeer_05,
+    size: "half"
+  },
+  {
+    id: 1306,
+    img: window.IMGS.stroeer_06,
+    size: "half"
+  },
+  {
+    id: 1307,
+    img: window.IMGS.stroeer_07,
+    size: "full"
+  },
+  {
+    id: 1308,
+    img: window.IMGS.stroeer_08,
+    size: "half"
+  },
+  {
+    id: 1309,
+    img: window.IMGS.stroeer_09,
+    size: "half"
+  },
+  {
+    id: 1310,
+    img: window.IMGS.stroeer_10,
+    size: "full"
+  }
+  ]
+}, {
   client: "Katholische Akademie",
   images: [{
     id: 6,
