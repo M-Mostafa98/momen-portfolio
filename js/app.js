@@ -169,31 +169,47 @@ var ASSIGNMENTS = [{
 }, {
   client: "Str\u00f6er \u2013 Kochevent Olav\u2019s Kitchen",
   images: [{
-    id: 1501,
-    img: window.IMGS.stroeer2_01,
-    size: "full"
-  }, {
-    id: 1502,
-    img: window.IMGS.stroeer2_02,
-    size: "half"
-  }, {
     id: 1503,
     img: window.IMGS.stroeer2_03,
-    size: "half"
+    size: "full"
   }, {
-    id: 15045,
+    id: 1510,
+    img: window.IMGS.stroeer2_10,
+    size: "third"
+  }, {
+    id: 1511,
+    img: window.IMGS.stroeer2_11,
+    size: "third"
+  }, {
+    id: 1515,
+    img: window.IMGS.stroeer2_15,
+    size: "third"
+  }, {
+    id: 150402,
     pair: [{
       id: 1504,
       img: window.IMGS.stroeer2_04,
       ratio: 0.665
     }, {
-      id: 1505,
-      img: window.IMGS.stroeer2_05,
+      id: 1502,
+      img: window.IMGS.stroeer2_02,
       ratio: 1.504
     }]
   }, {
     id: 1506,
     img: window.IMGS.stroeer2_06,
+    size: "full"
+  }, {
+    id: 1512,
+    img: window.IMGS.stroeer2_12,
+    size: "half"
+  }, {
+    id: 1514,
+    img: window.IMGS.stroeer2_14,
+    size: "half"
+  }, {
+    id: 1509,
+    img: window.IMGS.stroeer2_09,
     size: "full"
   }, {
     id: 1507,
@@ -204,44 +220,25 @@ var ASSIGNMENTS = [{
     img: window.IMGS.stroeer2_08,
     size: "half"
   }, {
-    id: 1509,
-    img: window.IMGS.stroeer2_09,
+    id: 1505,
+    img: window.IMGS.stroeer2_05,
     size: "full"
   }, {
-    id: 1510,
-    img: window.IMGS.stroeer2_10,
-    size: "half"
+    id: 1513,
+    img: window.IMGS.stroeer2_13,
+    size: "third"
   }, {
-    id: 1511,
-    img: window.IMGS.stroeer2_11,
-    size: "half"
-  }, {
-    id: 1512,
-    img: window.IMGS.stroeer2_12,
-    size: "full"
-  }, {
-    id: 151314,
-    pair: [{
-      id: 1513,
-      img: window.IMGS.stroeer2_13,
-      ratio: 0.665
-    }, {
-      id: 1514,
-      img: window.IMGS.stroeer2_14,
-      ratio: 1.504
-    }]
-  }, {
-    id: 1515,
-    img: window.IMGS.stroeer2_15,
+    id: 1517,
+    img: window.IMGS.stroeer2_17,
     size: "third"
   }, {
     id: 1516,
     img: window.IMGS.stroeer2_16,
     size: "third"
   }, {
-    id: 1517,
-    img: window.IMGS.stroeer2_17,
-    size: "third"
+    id: 1501,
+    img: window.IMGS.stroeer2_01,
+    size: "full"
   }]
 }, {
   client: "Katholische Akademie",
