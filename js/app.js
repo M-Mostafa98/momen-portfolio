@@ -185,6 +185,7 @@ var ASSIGNMENTS = [{
   client: "Katholische Akademie",
   images: [{
     id: 6,
+    hidden: true,
     img: window.IMGS.IMG_0005,
     size: "two-thirds",
     align: "center"
@@ -198,6 +199,7 @@ var ASSIGNMENTS = [{
     size: "half"
   }, {
     id: 3,
+    hidden: true,
     img: window.IMGS.IMG_0002,
     size: "two-thirds",
     align: "center"
@@ -1047,7 +1049,7 @@ var HERO_SLIDES = [
   { key: "drux_06" },
   { key: "nbank_01" },
   { key: "nbank_05" },
-  { key: "IMG_0005" },
+  // { key: "IMG_0005" }, (ausgeblendet)
   { key: "IMG_0029" },
   { key: "chinaday_01" }
 ];
