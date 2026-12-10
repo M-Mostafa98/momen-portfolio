@@ -502,6 +502,21 @@ var ITEMS = {
     size: "third"
   }],
   journalismus: [{
+    id: 280,
+    title: "",
+    desc: "",
+    caption: "Tanja Tschöke, Schriftstellerin des Buches „Das Haus gehört uns ALLEN“.",
+    img: window.IMGS.tanja_01,
+    size: "full"
+  }, {
+    id: 281,
+    title: "",
+    desc: "",
+    caption: "Tanja Tschöke, Schriftstellerin des Buches „Das Haus gehört uns ALLEN“.",
+    img: window.IMGS.tanja_02,
+    pair: [{ img: window.IMGS.tanja_03, ratio: 0.665, caption: "Das Buch „Das Haus gehört uns ALLEN“." }, { img: window.IMGS.tanja_02, ratio: 1.504, caption: "Tanja Tschöke, Schriftstellerin des Buches „Das Haus gehört uns ALLEN“." }],
+    gapAfter: true
+  }, {
     id: 260,
     title: "",
     desc: "",
@@ -1938,6 +1953,15 @@ function JournalismusLayout(_ref5) {
       alignItems: "start"
     }
   }, items.map(function (photo, i) {
+    if (photo.pair) return /*#__PURE__*/React.createElement("div", {
+      key: i,
+      style: { gridColumn: "1 / -1", display: "flex", gap: "12px", alignItems: "flex-start", marginBottom: photo.gapAfter ? "60px" : undefined }
+    }, photo.pair.map(function (p, j) {
+      return /*#__PURE__*/React.createElement("div", { key: j, style: { flex: p.ratio + " 1 0", minWidth: 0 } }, /*#__PURE__*/React.createElement(JournalismusItem, {
+        photo: Object.assign({ title: "", desc: "", size: "full" }, p, { gapAfter: false, caption: p.caption }),
+        onOpen: onOpen
+      }));
+    }));
     return /*#__PURE__*/React.createElement(JournalismusItem, {
       key: i,
       photo: photo,
