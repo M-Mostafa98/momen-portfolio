@@ -77,20 +77,67 @@ var ASSIGNMENTS = [{
 }, {
   client: "NBank",
   images: [{
-    id: 901,
-    img: window.IMGS.nbank_01,
+    id: 1407,
+    img: window.IMGS.baukongress_07,
     size: "full"
   }, {
-    id: 9610,
+    id: 1401,
+    img: window.IMGS.baukongress_01,
+    size: "full"
+  }, {
+    id: 1402,
+    img: window.IMGS.baukongress_02,
+    size: "half"
+  }, {
+    id: 1403,
+    img: window.IMGS.baukongress_03,
+    size: "half"
+  }, {
+    id: 1404,
+    img: window.IMGS.baukongress_04,
+    size: "full"
+  }, {
+    id: 1405,
+    img: window.IMGS.baukongress_05,
+    size: "half"
+  }, {
+    id: 1406,
+    img: window.IMGS.baukongress_06,
+    size: "half"
+  }, {
+    id: 14086,
     pair: [{
+      id: 1408,
+      img: window.IMGS.baukongress_08,
+      ratio: 1.502
+    }, {
       id: 906,
       img: window.IMGS.nbank_06,
       ratio: 0.666
-    }, {
-      id: 910,
-      img: window.IMGS.nbank_10,
-      ratio: 1.5
     }]
+  }, {
+    id: 1409,
+    img: window.IMGS.baukongress_09,
+    size: "full"
+  }, {
+    id: 14101,
+    pair: [{
+      id: 1410,
+      img: window.IMGS.baukongress_10,
+      ratio: 0.666
+    }, {
+      id: 1411,
+      img: window.IMGS.baukongress_11,
+      ratio: 1.502
+    }]
+  }, {
+    id: 1412,
+    img: window.IMGS.baukongress_12,
+    size: "half"
+  }, {
+    id: 1413,
+    img: window.IMGS.baukongress_13,
+    size: "half"
   }, {
     id: 911,
     img: window.IMGS.nbank_11,
@@ -99,14 +146,6 @@ var ASSIGNMENTS = [{
     id: 908,
     img: window.IMGS.nbank_08,
     size: "half"
-  }, {
-    id: 909,
-    img: window.IMGS.nbank_09,
-    size: "half"
-  }, {
-    id: 905,
-    img: window.IMGS.nbank_05,
-    size: "full"
   }, {
     id: 9203,
     pair: [{
@@ -119,68 +158,91 @@ var ASSIGNMENTS = [{
       ratio: 1.504
     }]
   }, {
-    id: 904,
-    img: window.IMGS.nbank_04,
-    size: "half"
-  }, {
     id: 907,
     img: window.IMGS.nbank_07,
-    size: "half"
+    size: "full"
+  }, {
+    id: 905,
+    img: window.IMGS.nbank_05,
+    size: "full"
   }]
 }, {
   client: "Str\u00f6er \u2013 Kochevent Olav\u2019s Kitchen",
-  images: [
-  {
-    id: 1301,
-    img: window.IMGS.stroeer_01,
+  images: [{
+    id: 1501,
+    img: window.IMGS.stroeer2_01,
     size: "full"
-  },
-  {
-    id: 1302,
-    img: window.IMGS.stroeer_02,
+  }, {
+    id: 1502,
+    img: window.IMGS.stroeer2_02,
     size: "half"
-  },
-  {
-    id: 1303,
-    img: window.IMGS.stroeer_03,
+  }, {
+    id: 1503,
+    img: window.IMGS.stroeer2_03,
     size: "half"
-  },
-  {
-    id: 1304,
-    img: window.IMGS.stroeer_04,
+  }, {
+    id: 15045,
+    pair: [{
+      id: 1504,
+      img: window.IMGS.stroeer2_04,
+      ratio: 0.665
+    }, {
+      id: 1505,
+      img: window.IMGS.stroeer2_05,
+      ratio: 1.504
+    }]
+  }, {
+    id: 1506,
+    img: window.IMGS.stroeer2_06,
     size: "full"
-  },
-  {
-    id: 1305,
-    img: window.IMGS.stroeer_05,
+  }, {
+    id: 1507,
+    img: window.IMGS.stroeer2_07,
     size: "half"
-  },
-  {
-    id: 1306,
-    img: window.IMGS.stroeer_06,
+  }, {
+    id: 1508,
+    img: window.IMGS.stroeer2_08,
     size: "half"
-  },
-  {
-    id: 1307,
-    img: window.IMGS.stroeer_07,
+  }, {
+    id: 1509,
+    img: window.IMGS.stroeer2_09,
     size: "full"
-  },
-  {
-    id: 1308,
-    img: window.IMGS.stroeer_08,
+  }, {
+    id: 1510,
+    img: window.IMGS.stroeer2_10,
     size: "half"
-  },
-  {
-    id: 1309,
-    img: window.IMGS.stroeer_09,
+  }, {
+    id: 1511,
+    img: window.IMGS.stroeer2_11,
     size: "half"
-  },
-  {
-    id: 1310,
-    img: window.IMGS.stroeer_10,
+  }, {
+    id: 1512,
+    img: window.IMGS.stroeer2_12,
     size: "full"
-  }
-  ]
+  }, {
+    id: 151314,
+    pair: [{
+      id: 1513,
+      img: window.IMGS.stroeer2_13,
+      ratio: 0.665
+    }, {
+      id: 1514,
+      img: window.IMGS.stroeer2_14,
+      ratio: 1.504
+    }]
+  }, {
+    id: 1515,
+    img: window.IMGS.stroeer2_15,
+    size: "third"
+  }, {
+    id: 1516,
+    img: window.IMGS.stroeer2_16,
+    size: "third"
+  }, {
+    id: 1517,
+    img: window.IMGS.stroeer2_17,
+    size: "third"
+  }]
 }, {
   client: "Katholische Akademie",
   images: [{
@@ -313,10 +375,6 @@ var ASSIGNMENTS = [{
     id: 710,
     img: window.IMGS.pfingst_10,
     size: "half"
-  }, {
-    id: 690,
-    img: window.IMGS.akademie_raum,
-    size: "full"
   }]
 }, {
   client: "Madsack Verlags- und Redaktionsgesellschaft",
