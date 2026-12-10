@@ -313,6 +313,10 @@ var ASSIGNMENTS = [{
     id: 710,
     img: window.IMGS.pfingst_10,
     size: "half"
+  }, {
+    id: 690,
+    img: window.IMGS.akademie_raum,
+    size: "full"
   }]
 }, {
   client: "Madsack Verlags- und Redaktionsgesellschaft",
